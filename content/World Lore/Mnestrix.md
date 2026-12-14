@@ -1,0 +1,3 @@
+A small, magical device that can contain memories. Generally able to fit into the palm of your hand, they are often made of metal, wood, or stone. A mnestrix can be opened to reveal the memories within, represented with colorful, glimmering light.
+
+Memories inside can be lightly perused by hovering a hand through them. This gives a brief snapshot of the memories while keeping the mnestrix intact. Memories can be fully absorbed by pulling the magic energy out of the mnestrix. This grants the user full access to the memories within, but they vanish from the inside of the mnestrix.
